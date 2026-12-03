@@ -1,0 +1,21 @@
+# Gizli bilgiler: ASLA depoya girmemeli
+anahtarlar.txt
+.env
+
+# Bot çalışırken oluşan veriler (hesap bilgisi içerir)
+durum/
+veri/
+yedek/
+vps/
+DURDUR
+HEPSINI_KAPAT
+*.log
+
+# Python / IDE
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+.venv/
+venv/
+.pytest_cache/

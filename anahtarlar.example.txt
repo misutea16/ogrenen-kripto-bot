@@ -1,0 +1,15 @@
+# Bu dosyayı "anahtarlar.txt" adıyla kopyala ve doldur. anahtarlar.txt .gitignore'dadır, GitHub'a gitmez.
+# Binance > API Yönetimi: ÇEKİM (Withdraw) iznini KAPALI tut. Manuel mod için sadece "Enable Reading" yeterli.
+
+# Manuel ve gerçek mod
+GERCEK_API_KEY=
+GERCEK_API_SECRET=
+
+# Demo mod (demo.binance.com)
+DEMO_API_KEY=
+DEMO_API_SECRET=
+
+# İsteğe bağlı: günlük talimat telefonuna Telegram ile gelsin
+# @BotFather ile bot oluştur, token'ı yaz; botuna bir mesaj gönderince CHAT_ID otomatik eklenir.
+TELEGRAM_TOKEN=
+TELEGRAM_CHAT_ID=
